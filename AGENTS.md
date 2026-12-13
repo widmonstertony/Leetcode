@@ -39,7 +39,7 @@ Run `python -m pytest`, `python -m compileall -q app.py leettutor scripts tests`
 JavaScript files. The committed catalog must match the Python curriculum.
 Branch from protected `master`, open a PR,
 and merge after `LeetTutor quality and demo deployment` passes. A merge packages
-only `web-demo`, then the repository-scoped runner atomically deploys it to
+only `web-demo`, then the repository-scoped SSM deployer atomically deploys it to
 `https://tonytan.me/leetcode/`. No Python service, user solution, progress,
 prompt, response, or local model is installed on EC2.
 
