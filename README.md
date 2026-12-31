@@ -233,3 +233,12 @@ python3 -m venv .venv
 ```
 
 Windows 把 `.venv/bin/python` 换成 `.venv\Scripts\python.exe`。
+
+
+## Software license
+
+Original code and documentation by widmonstertony may be used, modified and distributed commercially under the [MIT License](LICENSE). Keep the copyright and permission notice in all copies or substantial portions of the software.
+
+Third-party code, exercises, problem statements, course materials, datasets and trademarks retain their original terms.
+
+本仓库中由 widmonstertony 原创的代码和文档采用 [MIT 许可证](LICENSE)，允许商用、修改和再发布，须保留版权与许可声明。第三方题目、课程材料、数据和代码仍适用各自条款。
